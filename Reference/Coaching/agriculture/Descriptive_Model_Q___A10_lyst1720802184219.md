@@ -1,0 +1,16 @@
+|S. No|Prospects of Horticultural Crops|Challenges faced by the horticultural<br>sector|
+|---|---|---|
+|**1.**|**Increasing Demand:**The production of<br>horticultural commodities is**far less** as<br>compared to the existing demand in<br>the country. So, there is a vast scope to<br>produce more horticultural crops|**Lack of Insurance facility:**Horticulture<br>does not enjoy a safety net like the<br>Minimum Support Price (MSP) for food<br>grains.|
+
+
+|2.|Cheap Input availability: Compared to<br>other countries, agricultural labour and<br>other agricultural inputs are far<br>cheaper and easily available here,<br>which reduce the cost of production<br>and generate more profit.|High Initial Investment: Higher input<br>costs than food grains make it a difficult<br>set up, especially when there is no<br>support from the local governments to<br>the smaller farmers.|
+|---|---|---|
+|**3.**|**Awareness of storage and processing**<br>**methods**also increase the availability<br>of the produce, job opportunity and<br>income generation.|**Inadequate availability of disease-free,**<br>**high-quality planting material**and slow<br>dissemination<br>and<br>adaptability<br>of<br>improve high yielding cultivars/hybrids.|
+|**4.**|**Area availability:**Major areas in the<br>country<br>are<br>suitable<br>only<br>for<br>horticultural crops, like mango, tea,<br>coconut and arecanut, as they are non-<br>arable,<br>rocky,<br>stony,<br>marshy,<br>undulated, and sloppy.|**Price Fluctuations:**<br>It gets challenging for marginal farmers<br>to cope with the high price fluctuations.<br>Limited<br>availability<br>of<br>market<br>intelligence, mainly for exports makes it<br>a tougher option to choose.|
+
+
+|S. No|Initiative|About the initiatives|
+|---|---|---|
+|1.|**Mission**<br>**for**<br>**Integrated**<br>**Development of Horticulture**<br>**(MIDH):**|❖ MIDH is a**Centrally Sponsored Scheme for**<br>**the holistic growth of the horticulture**<br>**sector** covering fruits, vegetables, root &<br>tuber crops, mushrooms, spices, flowers,<br>aromatic plants, coconut, cashew, cocoa,<br>and bamboo.|
+|2.|**Horticulture**<br>**Cluster**<br>**Development Programme:**|❖ It is a**central sector programme** designed<br>to**leverage geographical specialization**and<br>promote<br>integrated<br>and<br>market-led<br>development of horticulture clusters to<br>make them**globally competitive.**<br>❖ It will address all major issues related to<br>the Indian horticulture sector including**pre-**<br>**production,**<br>**production,**<br>**post-harvest**<br>**management, logistics, marketing, and**<br>**branding. **|
+|3.|**Revenue Insurance Scheme**<br>**for Plantation Crops (RISPC):**|❖ It is an insurance scheme available**only to**<br>**plantation crops**, for which insurance can<br>no longer be availed from**PM Fasal Bima**<br>**Yojana.**<br>❖ RISPC is an improved form of the**Price**<br>**Stabilization Fund (PSF) Scheme.**<br>❖ It covers**small growers** of Rubber, Tea,<br>Coffee, Tobacco, and Cardamom having**10**<br>**ha or less landholding.**|

@@ -1,0 +1,95 @@
+|Conte|nts|Col3|Col4|
+|---|---|---|---|
+|1 <br>|What is Rural banking? ......................................................................................................................... 4|What is Rural banking? ......................................................................................................................... 4|What is Rural banking? ......................................................................................................................... 4|
+||<br>History of Rural banking in India|................................................................................................... 4|................................................................................................... 4|
+||<br>Co-operative Agriculture Credit Institutions ................................................................................. 5|<br>Co-operative Agriculture Credit Institutions ................................................................................. 5|<br>Co-operative Agriculture Credit Institutions ................................................................................. 5|
+||1.2.1<br>Primary Agricultural Credit|Society (PACS) ........................................................................... 6|Society (PACS) ........................................................................... 6|
+||1.2.2<br>District Central Co-operative Banks (DCCBs) ........................................................................ 6|1.2.2<br>District Central Co-operative Banks (DCCBs) ........................................................................ 6|1.2.2<br>District Central Co-operative Banks (DCCBs) ........................................................................ 6|
+||1.2.3<br>State Co-operative Bank (SCB) .............................................................................................. 7|1.2.3<br>State Co-operative Bank (SCB) .............................................................................................. 7|1.2.3<br>State Co-operative Bank (SCB) .............................................................................................. 7|
+||1.2.4<br>Land Development Banks ..................................................................................................... 7|1.2.4<br>Land Development Banks ..................................................................................................... 7|1.2.4<br>Land Development Banks ..................................................................................................... 7|
+||<br>Some other cooperative finance institutions ............................................................................... 8|<br>Some other cooperative finance institutions ............................................................................... 8|<br>Some other cooperative finance institutions ............................................................................... 8|
+||1.3.1<br>Large-Sized Adivasi Multi-Purpose Co-operative Societies (LAMPS) .................................... 8|1.3.1<br>Large-Sized Adivasi Multi-Purpose Co-operative Societies (LAMPS) .................................... 8|1.3.1<br>Large-Sized Adivasi Multi-Purpose Co-operative Societies (LAMPS) .................................... 8|
+||1.3.2<br>Farmers' Service Society (FSS)............................................................................................... 8|1.3.2<br>Farmers' Service Society (FSS)............................................................................................... 8|1.3.2<br>Farmers' Service Society (FSS)............................................................................................... 8|
+||1.3.3<br>National Cooperative Development Corporation (NCDC) .................................................... 9|1.3.3<br>National Cooperative Development Corporation (NCDC) .................................................... 9|1.3.3<br>National Cooperative Development Corporation (NCDC) .................................................... 9|
+||1.3.4<br>National Cooperative Union of India (NCUI) ......................................................................... 9|1.3.4<br>National Cooperative Union of India (NCUI) ......................................................................... 9|1.3.4<br>National Cooperative Union of India (NCUI) ......................................................................... 9|
+||1.3.5<br>Difference between Co-operative Banks and Co-operative Societies .................................. 9|1.3.5<br>Difference between Co-operative Banks and Co-operative Societies .................................. 9|1.3.5<br>Difference between Co-operative Banks and Co-operative Societies .................................. 9|
+|2 <br>|Public Sector Lending ............................................................................................................................ 9|Public Sector Lending ............................................................................................................................ 9|Public Sector Lending ............................................................................................................................ 9|
+||<br>The categories under priority sector are as follows ................................................................... 10|<br>The categories under priority sector are as follows ................................................................... 10|<br>The categories under priority sector are as follows ................................................................... 10|
+||<br>Targets /Sub-targets for Priority|sector ...................................................................................... 10|sector ...................................................................................... 10|
+||2.2.1<br>UCBs shall comply with the stipulated targets as under: ................................................... 11|2.2.1<br>UCBs shall comply with the stipulated targets as under: ................................................... 11|2.2.1<br>UCBs shall comply with the stipulated targets as under: ................................................... 11|
+|3 <br>|Important Financial Institutions in India ............................................................................................. 12|Important Financial Institutions in India ............................................................................................. 12|Important Financial Institutions in India ............................................................................................. 12|
+||<br>RBI ............................................................................................................................................... 12|<br>RBI ............................................................................................................................................... 12|<br>RBI ............................................................................................................................................... 12|
+||<br>NABARD (National Bank for Agriculture and|<br>NABARD (National Bank for Agriculture and|Rural Development) ............................................. 12|
+||<br>RRBs ............................................................................................................................................ 12|<br>RRBs ............................................................................................................................................ 12|<br>RRBs ............................................................................................................................................ 12|
+||<br>Commercial Banks ....................................................................................................................... 14|<br>Commercial Banks ....................................................................................................................... 14|<br>Commercial Banks ....................................................................................................................... 14|
+||3.4.1<br>Public sector Banks – History and Current .......................................................................... 14|3.4.1<br>Public sector Banks – History and Current .......................................................................... 14|3.4.1<br>Public sector Banks – History and Current .......................................................................... 14|
+||3.4.2<br>Private sector Banks ............................................................................................................ 16|3.4.2<br>Private sector Banks ............................................................................................................ 16|3.4.2<br>Private sector Banks ............................................................................................................ 16|
+||3.4.3<br>Foreign banks ...................................................................................................................... 16|3.4.3<br>Foreign banks ...................................................................................................................... 16|3.4.3<br>Foreign banks ...................................................................................................................... 16|
+||<br>SFBs ............................................................................................................................................. 16|<br>SFBs ............................................................................................................................................. 16|<br>SFBs ............................................................................................................................................. 16|
+||3.5.1<br>Objectives of SFBs ............................................................................................................... 17|3.5.1<br>Objectives of SFBs ............................................................................................................... 17|3.5.1<br>Objectives of SFBs ............................................................................................................... 17|
+||3.5.2<br>Functions of SFBs ................................................................................................................ 17|3.5.2<br>Functions of SFBs ................................................................................................................ 17|3.5.2<br>Functions of SFBs ................................................................................................................ 17|
+||3.5.3<br>They different from other commercial banks in the following ways .................................. 17|3.5.3<br>They different from other commercial banks in the following ways .................................. 17|3.5.3<br>They different from other commercial banks in the following ways .................................. 17|
+||<br>Payments Banks .......................................................................................................................... 17|<br>Payments Banks .......................................................................................................................... 17|<br>Payments Banks .......................................................................................................................... 17|
+||<br>Local Area Banks ......................................................................................................................... 18|<br>Local Area Banks ......................................................................................................................... 18|<br>Local Area Banks ......................................................................................................................... 18|
+||<br>NHB (National Housing Bank) ..................................................................................................... 19|<br>NHB (National Housing Bank) ..................................................................................................... 19|<br>NHB (National Housing Bank) ..................................................................................................... 19|
+||<br>SIDBI (Small Industries Development Bank of India) .................................................................. 19|<br>SIDBI (Small Industries Development Bank of India) .................................................................. 19|<br>SIDBI (Small Industries Development Bank of India) .................................................................. 19|
+
+
+|Col1|IRDAI (Insurance Regulatory and Development Authority of India) ........................................... 19|
+|---|---|
+||<br>EXIM BANK (Export Import Bank) ............................................................................................... 19|
+||<br>ECGC (Export Credit Guarantee Corporation of India) ............................................................... 20|
+||<br>DICGC (Deposit Insurance and Credit Guarantee Corporation) ................................................. 20|
+||<br>GIC (General Insurance Corporation) .......................................................................................... 21|
+||<br>LIC (Life Insurance Corporation of India) .................................................................................... 21|
+||<br>AICIL (Agriculture Insurance Company of India Limited) ............................................................ 21|
+|4|Important Terminologies .................................................................................................................... 22|
+||<br>Financial Inclusion ....................................................................................................................... 22|
+||<br>Micro Credit ................................................................................................................................ 22|
+||4.2.1<br>Micro Credit Innovations Department ................................................................................ 22|
+
+
+|Categories Domestic Foreign banks with less Regional Rural Banks Small Finance Banks<br>commercial banks than 20 branches<br>(excl. RRBs & SFBs)<br>& foreign banks<br>with 20 branches<br>and above|Col2|Col3|Col4|Col5|
+|---|---|---|---|---|
+|**Total**<br>**Priority**<br>**Sector**|40 per cent of ANBC<br>as<br>computed<br>or<br>CEOBE whichever is<br>higher|40 per cent of ANBC as<br>computed<br>or<br>CEOBE<br>whichever is higher; out<br>of which up to 32% can<br>be in the form of lending<br>to Exports and not less<br>than 8% can be to any<br>other priority sector|75 per cent of ANBC<br>as<br>computed<br>or<br>CEOBE whichever is<br>higher;<br>However,<br>lending to Medium<br>Enterprises,<br>Social<br>Infrastructure<br>and<br>Renewable<br>Energy<br>shall be reckoned for<br>priority<br>sector<br>achievement only up|75 per cent of ANBC<br>as<br>computed<br>or<br>CEOBE whichever is<br>higher.|
+
+
+|Col1|Col2|Col3|to 15 per cent of<br>ANBC.|Col5|
+|---|---|---|---|---|
+|**Agriculture**|18 per cent of ANBC<br>or CEOBE, whichever<br>is higher; out of<br>which a target of 10<br>percent# is<br>prescribed for Small<br>and<br>Marginal<br>Farmers (SMFs)|Not applicable|18 per cent ANBC or<br>CEOBE, whichever is<br>higher; out of which<br>a <br>target<br>of<br>10<br>percent# is<br>prescribed for SMFs|18 per cent of ANBC or<br>CEOBE, whichever is<br>higher; out of which a<br>target<br>of<br>10<br>percent# is prescribed<br>for SMFs|
+|**Micro**<br>**Enterprises**|7.5 per cent of ANBC<br>or CEOBE, whichever<br>is higher|Not applicable|7.5 per cent of ANBC<br>or<br>CEOBE,<br>whichever is higher|7.5 per cent of ANBC<br>or CEOBE, whichever<br>is higher|
+|**Advances**<br>**to Weaker**<br>**Sections**|12 percent# of ANBC<br>or CEOBE, whichever<br>is higher|Not applicable|15 per cent of ANBC<br>or<br>CEOBE,<br>whichever is higher|12 percent# of ANBC<br>or CEOBE, whichever<br>is higher|
+|**# Revised targets forSMFs and Weaker Section will be implemented in a phased manner as indicated in para**<br>**5.2 **|**# Revised targets forSMFs and Weaker Section will be implemented in a phased manner as indicated in para**<br>**5.2 **|**# Revised targets forSMFs and Weaker Section will be implemented in a phased manner as indicated in para**<br>**5.2 **|**# Revised targets forSMFs and Weaker Section will be implemented in a phased manner as indicated in para**<br>**5.2 **|**# Revised targets forSMFs and Weaker Section will be implemented in a phased manner as indicated in para**<br>**5.2 **|
+
+
+|Categories Primary Urban Co-operative Bank|Col2|
+|---|---|
+|**Total**<br>**Priority**<br>**Sector**|40 per cent of ANBC or CEOBE, whichever is higher, in FY2019-20, which shall stand increased<br>to 75 per cent of ANBC or CEOBE, whichever is higher, with effect from FY2025-26. UCBs shall<br>comply with the stipulated target as per the following milestones:<br>**FY2019-20** **FY2020-21 FY2021-22** <br>**FY2022-23** **FY2023-24 FY2024-25** **FY2025-26**<br>40%<br>45%<br>50%<br>60%<br> 60%<br>65%<br>  75%|
+|**Micro Enterprises**|7.5 per cent of ANBC or CEOBE, whichever is higher|
+|**Advances**<br>**to**<br>**Weaker Sections**|12 per cent of ANBC or CEOBE, whichever is higher. The revised targets for weaker sections<br>will be implemented in a phased manner as indicated below:<br>**FY2019-20** **FY2020-21 FY2021-22** <br>**FY2022-23** **FY2023-24 FY2024-25** **FY2025-26**<br>10.00%<br>11.00%<br>11.50%<br>11.50%<br>11.50%<br>11.75%<br>12.00%|
+|**# Revised targets for weaker sections will be implemented in a phased manner as indicated below**|**# Revised targets for weaker sections will be implemented in a phased manner as indicated below**|
+
+
+|Financial Year Small and Marginal Farmers target * Weaker Sections target ^|Col2|Col3|
+|---|---|---|
+|**2020-21**|8%|10%|
+|**2021-22**|9%|11%|
+|**2022-23**|9.5%|11.5%|
+|**2023-24**|10%|12%|
+
+
+|List of Scheduled Public Sector Banks|Col2|Col3|
+|---|---|---|
+|**Sr. No**|**Name of the Bank**|**Merged banks**|
+|**1.**|Bank of Baroda|Vijaya Bank and Dena Bank|
+|**2.**|Bank of India||
+|**3.**|Bank of Maharashtra||
+|**4.**|Canara Bank|Syndicate bank|
+|**5.**|Central Bank of India||
+|**6.**|Indian Bank|Allahabad bank|
+|**7.**|Indian Overseas Bank||
+|**8.**|Punjab & Sind Bank||
+|**9.**|Punjab National Bank|Oriental Bank of Commerce and United<br>Bank of India|
+|**10.**|State Bank of India|State Bank of Bikaner and Jaipur<br>State Bank of Hyderabad<br>State Bank of Mysore<br>State Bank of Patiala<br>State Bank of Travencore<br>Bharatiya Mahila Bank|
+|**11.**|UCO Bank||
+|**12.**|Union Bank of India|Andhra Bank and Corporation Bank|

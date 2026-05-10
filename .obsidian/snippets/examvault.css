@@ -1,0 +1,590 @@
+/* ==========================================================
+   ExamVault — Gamified Learning UI
+   Dark mode only · Amber #E8A87C accent · Flat design
+   Spec: CLAUDE.md (exact hex codes)
+   ========================================================== */
+
+/* ---------- Color tokens (override theme defaults) ---------- */
+.theme-dark {
+  --bg-primary:        #1a1b23;
+  --bg-secondary:      #22232d;
+  --bg-tertiary:       #2a2b37;
+  --text-primary:      #e8e6e3;
+  --text-secondary:    #9a9a9a;
+  --accent:            #E8A87C;
+  --accent-hover:      #f3b58c;
+  --accent-soft:       rgba(232, 168, 124, 0.12);
+  --accent-medium:     rgba(232, 168, 124, 0.40);
+
+  --briefing-bg:       #1e2433;
+  --briefing-edge:     #5b8acb;
+  --challenge-bg:      #2d2517;
+  --challenge-edge:    #E8A87C;
+  --success-bg:        #2d4a3e;
+  --success-edge:      #7ec8a0;
+  --deepdive-bg:       #1a1b23;
+
+  --progress-track:    #2a2b37;
+
+  /* Push tokens into Obsidian's variables */
+  --background-primary:        var(--bg-primary);
+  --background-primary-alt:    var(--bg-secondary);
+  --background-secondary:      var(--bg-secondary);
+  --background-secondary-alt:  var(--bg-tertiary);
+  --background-modifier-border: transparent;
+  --background-modifier-hover:  var(--bg-tertiary);
+  --background-modifier-active: var(--accent-soft);
+
+  --text-normal:        var(--text-primary);
+  --text-muted:         var(--text-secondary);
+  --text-faint:         #6a6a6a;
+
+  --interactive-accent:        var(--accent);
+  --interactive-accent-hover:  var(--accent-hover);
+  --text-on-accent:            #1a1b23;
+  --tag-color:                 var(--accent);
+  --tag-background:            var(--accent-soft);
+}
+
+/* ---------- Typography ---------- */
+body {
+  --font-text:        "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-interface:   "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-monospace:   "JetBrains Mono", "Menlo", "Consolas", monospace;
+  --font-text-size:   17px;
+}
+
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-content {
+  font-family: var(--font-text);
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-source-view .cm-header {
+  font-family: var(--font-text);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.markdown-preview-view h1 { font-size: 2.0em;  margin-top: 1.4em; margin-bottom: 0.4em; }
+.markdown-preview-view h2 { font-size: 1.5em;  margin-top: 1.6em; margin-bottom: 0.4em; }
+.markdown-preview-view h3 { font-size: 1.2em;  margin-top: 1.3em; color: var(--accent); }
+.markdown-preview-view h4 { font-size: 1.05em; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.markdown-preview-view p { margin: 0.8em 0; }
+.markdown-preview-view strong { color: var(--accent); font-weight: 600; }
+.markdown-preview-view em { color: var(--text-primary); font-style: italic; }
+.markdown-preview-view blockquote {
+  border-left: 2px solid var(--accent-medium);
+  background: var(--bg-secondary);
+  border-radius: 0 6px 6px 0;
+  padding: 8px 16px;
+  color: var(--text-secondary);
+}
+
+/* ---------- Layout (readable line length) ---------- */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-sizer {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.markdown-preview-view {
+  padding: 32px 36px 64px;
+}
+
+/* Flat — no shadows, no borders */
+.callout,
+.markdown-embed,
+.internal-embed,
+.workspace-leaf,
+.workspace-tab-header {
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* =========================================================
+   CUSTOM CALLOUTS
+   level-header · briefing · challenge · deep-dive · score · progress · tip
+   ========================================================= */
+
+/* ---------- level-header ---------- */
+.callout[data-callout="level-header"] {
+  background: linear-gradient(180deg, rgba(232,168,124,0.14) 0%, var(--bg-secondary) 36%);
+  border-top: 3px solid var(--accent) !important;
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin: 8px 0 24px;
+}
+.callout[data-callout="level-header"] .callout-icon { display: none; }
+.callout[data-callout="level-header"] .callout-title-inner {
+  color: var(--accent);
+  font-size: 1.35em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.callout[data-callout="level-header"] .callout-content {
+  color: var(--text-secondary);
+  font-size: 0.95em;
+  margin-top: 6px;
+}
+.callout[data-callout="level-header"] .callout-content strong {
+  color: var(--text-primary);
+}
+
+/* ---------- briefing — blue-tinted, teaching ---------- */
+.callout[data-callout="briefing"] {
+  background: var(--briefing-bg);
+  border-left: 3px solid var(--briefing-edge) !important;
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin: 22px 0;
+}
+.callout[data-callout="briefing"] .callout-icon { display: none; }
+.callout[data-callout="briefing"] .callout-title-inner {
+  color: #8eb6e8;
+  font-weight: 600;
+  font-size: 1.05em;
+}
+.callout[data-callout="briefing"] .callout-title::before {
+  content: "📖 ";
+  margin-right: 6px;
+}
+.callout[data-callout="briefing"] .callout-content {
+  color: var(--text-primary);
+  line-height: 1.75;
+}
+
+/* ---------- challenge — amber, the exam question ---------- */
+.callout[data-callout="challenge"] {
+  background: var(--challenge-bg);
+  border-left: 3px solid var(--challenge-edge) !important;
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin: 22px 0;
+}
+.callout[data-callout="challenge"] .callout-icon { display: none; }
+.callout[data-callout="challenge"] .callout-title-inner {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1.08em;
+}
+.callout[data-callout="challenge"] .callout-title::before {
+  content: "🎯 ";
+  margin-right: 6px;
+}
+.callout[data-callout="challenge"] .callout-content {
+  color: var(--text-primary);
+  font-size: 1.02em;
+  line-height: 1.7;
+}
+
+/* ---------- deep-dive — muted, foldable ---------- */
+.callout[data-callout="deep-dive"] {
+  background: var(--deepdive-bg);
+  border-left: 2px solid var(--text-secondary) !important;
+  border-radius: 8px;
+  padding: 16px 22px;
+  margin: 18px 0;
+  opacity: 0.92;
+}
+.callout[data-callout="deep-dive"] .callout-icon { display: none; }
+.callout[data-callout="deep-dive"] .callout-title-inner {
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 0.95em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.callout[data-callout="deep-dive"] .callout-title::before {
+  content: "🗺️ ";
+  margin-right: 6px;
+}
+
+/* ---------- my-answer — writable canvas ---------- */
+.callout[data-callout="my-answer"] {
+  background: rgba(232, 168, 124, 0.06);
+  border: 1px dashed var(--accent-medium) !important;
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin: 22px 0;
+  min-height: 120px;
+}
+.callout[data-callout="my-answer"] .callout-icon { display: none; }
+.callout[data-callout="my-answer"] .callout-title-inner {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1.05em;
+}
+.callout[data-callout="my-answer"] .callout-title::before {
+  content: "✍️ ";
+  margin-right: 6px;
+}
+.callout[data-callout="my-answer"] .callout-content {
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.callout[data-callout="my-answer"] .callout-content em,
+.callout[data-callout="my-answer"] .callout-content i {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* ---------- grader — Claude's feedback (appended on grading) ---------- */
+.callout[data-callout="grader"] {
+  background: var(--success-bg);
+  border-left: 3px solid var(--success-edge) !important;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 22px 0;
+}
+.callout[data-callout="grader"] .callout-icon { display: none; }
+.callout[data-callout="grader"] .callout-title-inner {
+  color: #a3d9b9;
+  font-weight: 600;
+  font-size: 1.05em;
+}
+.callout[data-callout="grader"] .callout-title::before {
+  content: "🧮 ";
+  margin-right: 4px;
+}
+.callout[data-callout="grader"] .callout-content {
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+
+/* ---------- score — green when complete ---------- */
+.callout[data-callout="score"] {
+  background: var(--success-bg);
+  border-left: 3px solid var(--success-edge) !important;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 22px 0;
+}
+.callout[data-callout="score"] .callout-icon { display: none; }
+.callout[data-callout="score"] .callout-title-inner {
+  color: #a3d9b9;
+  font-weight: 600;
+  font-size: 1.05em;
+}
+.callout[data-callout="score"] .callout-title::before {
+  content: "✓ ";
+  margin-right: 6px;
+}
+
+/* ---------- progress — horizontal bar ---------- */
+.callout[data-callout="progress"] {
+  background: transparent;
+  border: none !important;
+  padding: 4px 0 !important;
+  margin: 10px 0;
+}
+.callout[data-callout="progress"] .callout-title { display: none; }
+.callout[data-callout="progress"] .callout-content {
+  background: var(--progress-track);
+  border-radius: 4px;
+  height: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ---------- tip — collapsible reveal ---------- */
+.callout[data-callout="tip"] {
+  background: var(--bg-secondary);
+  border-left: 3px solid var(--accent) !important;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 22px 0;
+}
+.callout[data-callout="tip"] .callout-icon { display: none; }
+.callout[data-callout="tip"] .callout-title-inner {
+  color: var(--accent);
+  font-weight: 600;
+}
+.callout[data-callout="tip"] .callout-title::before {
+  content: "▶ ";
+  margin-right: 6px;
+}
+.callout[data-callout="tip"].is-collapsed .callout-title::before {
+  content: "▶ ";
+}
+.callout[data-callout="tip"]:not(.is-collapsed) .callout-title::before {
+  content: "▼ ";
+}
+
+/* ---------- Tables ---------- */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  margin: 16px 0;
+}
+table th {
+  background: var(--bg-tertiary);
+  color: var(--accent);
+  font-weight: 600;
+  text-align: left;
+  padding: 10px 14px;
+  border: none !important;
+}
+table td {
+  padding: 10px 14px;
+  border-top: 1px solid var(--bg-primary) !important;
+  color: var(--text-primary);
+}
+
+/* ---------- Links ---------- */
+.markdown-preview-view a,
+.markdown-preview-view .internal-link,
+.cm-link {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(232, 168, 124, 0.4);
+}
+.markdown-preview-view a:hover,
+.markdown-preview-view .internal-link:hover {
+  color: var(--accent-hover);
+  border-bottom-color: var(--accent);
+}
+.markdown-preview-view a.is-unresolved,
+.markdown-preview-view .internal-link.is-unresolved {
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+/* ---------- Code ---------- */
+.markdown-preview-view code,
+.markdown-source-view .cm-inline-code {
+  background: var(--bg-tertiary);
+  color: var(--accent);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: var(--font-monospace);
+  font-size: 0.9em;
+}
+.markdown-preview-view pre,
+.HyperMD-codeblock {
+  background: var(--bg-secondary) !important;
+  border-radius: 8px;
+  border: none !important;
+  padding: 16px !important;
+}
+
+/* ---------- Workspace / Sidebars ---------- */
+.workspace-leaf-content[data-type="markdown"],
+.view-content {
+  background: var(--bg-primary);
+}
+.nav-files-container,
+.nav-folder-children {
+  background: var(--bg-primary);
+}
+.nav-file-title.is-active,
+.nav-folder-title.is-active {
+  color: var(--accent) !important;
+  background: var(--accent-soft) !important;
+}
+.nav-file-title:hover,
+.nav-folder-title:hover {
+  color: var(--accent);
+}
+
+/* ---------- Tabs ---------- */
+.workspace-tab-header.is-active {
+  background: var(--bg-secondary);
+}
+.workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: var(--accent);
+}
+
+/* ---------- Status bar ---------- */
+.status-bar {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  border-top: 1px solid var(--bg-tertiary);
+}
+
+/* ---------- Meta Bind controls ---------- */
+.mb-input-text input,
+.mb-input-number input,
+.mb-input-text-area textarea {
+  background: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid transparent !important;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-family: var(--font-text);
+}
+.mb-input-text input:focus,
+.mb-input-number input:focus,
+.mb-input-text-area textarea:focus {
+  border-color: var(--accent) !important;
+  outline: none;
+}
+.mb-button button,
+button.mb-button-button,
+.mb-input-button-group button {
+  background: var(--accent) !important;
+  color: var(--bg-primary) !important;
+  border: none !important;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-text);
+  transition: background 0.15s;
+}
+.mb-button button:hover,
+button.mb-button-button:hover {
+  background: var(--accent-hover) !important;
+}
+.mb-input-slider input[type="range"] {
+  accent-color: var(--accent);
+  width: 100%;
+}
+.mb-input-toggle .mb-input-toggle-checkbox {
+  accent-color: var(--accent);
+}
+.mb-input-select select {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+/* ---------- XP bar utility (used inline in Dashboard) ---------- */
+.xp-bar {
+  display: block;
+  width: 100%;
+  height: 10px;
+  background: var(--progress-track);
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 6px 0 12px;
+}
+.xp-bar-fill {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-hover));
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+/* ---------- Mastery rows ---------- */
+.mastery-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0;
+  font-variant-numeric: tabular-nums;
+}
+.mastery-label {
+  flex: 0 0 150px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+.mastery-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--progress-track);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.mastery-fill {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+.mastery-pct {
+  flex: 0 0 50px;
+  text-align: right;
+  color: var(--text-secondary);
+}
+
+/* ---------- Stars ---------- */
+.stars {
+  color: var(--accent);
+  letter-spacing: 2px;
+  font-size: 1.05em;
+}
+
+/* ---------- Pill button ---------- */
+.start-pill {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--bg-primary);
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: none;
+  transition: background 0.15s, transform 0.15s;
+}
+.start-pill:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+  border-bottom: none;
+}
+
+/* ---------- Generic buttons ---------- */
+button:not(.mb-button-button):not(.clickable-icon),
+input[type="button"],
+input[type="submit"] {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-family: var(--font-text);
+  transition: background 0.15s;
+}
+button:not(.mb-button-button):not(.clickable-icon):hover {
+  background: var(--accent);
+  color: var(--bg-primary);
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar              { width: 8px; height: 8px; }
+::-webkit-scrollbar-track        { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb        { background: var(--bg-tertiary); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover  { background: var(--accent-medium); }
+
+/* ---------- Frontmatter folded by default in reading view ---------- */
+.metadata-container {
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+/* ---------- Tags ---------- */
+.tag,
+a.tag {
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  border-bottom: none;
+}
+
+/* ---------- Dataview tables ---------- */
+.dataview.table-view-table {
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* ---------- Selection ---------- */
+::selection { background: var(--accent-medium); color: var(--text-primary); }

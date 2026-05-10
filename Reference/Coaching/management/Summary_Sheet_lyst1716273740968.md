@@ -1,0 +1,4 @@
+|higher productivity|productivity|Col3|
+|---|---|---|
+|Higher motivation often leads to higher<br>morale of employees|High morale does not essentially result in<br>greatly motivated employees<br>|High morale does not essentially result in<br>greatly motivated employees<br>|
+|Motivation acquires primary concern in every<br>organization<br>because<br>high<br>motivation<br>essentially leads to higher productivity|High morale is a secondary phenomenon<br>because high morale may not necessarily lead<br>to higher productivity|High morale is a secondary phenomenon<br>because high morale may not necessarily lead<br>to higher productivity|

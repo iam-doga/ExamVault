@@ -1,0 +1,33 @@
+# Raw Telegram PDF downloads — 1.2GB, not for review
+_tools/tg_staging/
+
+# Obsidian machine-specific state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+.obsidian/app.json
+.obsidian/appearance.json
+
+# Backups
+*.bak
+*.bak.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editor temp
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python pipeline cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Anything in /tmp accidentally symlinked
+tmp/
